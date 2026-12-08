@@ -10,5 +10,17 @@
     "thumbnail": "assets/issue-01-detail.webp",
     "share_image": "assets/issue-01-magazine.jpg",
     "share_alt": "An open issue of Technology, Illustrated on a cobalt-blue background. Two blue grids compare the digital signatures that accompany a $12 payment."
+  },
+  {
+    "number": "02",
+    "title": "Where’s the orange ink?",
+    "topic": "Halftone Printing",
+    "date": "2026-12",
+    "display_date": "December 2026",
+    "intro": "Follow an orange peel to its tip. What looks like orange from a distance breaks into yellow and magenta dots up close.",
+    "cover": "assets/issue-02-small.webp",
+    "thumbnail": "assets/issue-02-detail.webp",
+    "share_image": "assets/issue-02-magazine.jpg",
+    "share_alt": "An open magazine on a blue, mint and lavender gradient. An orange peel curls into yellow and magenta printing dots across the spread."
   }
 ]
