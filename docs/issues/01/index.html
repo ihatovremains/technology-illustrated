@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Today vs Post-Quantum · Issue 01 · Technology, Illustrated</title>
+  <meta name="description" content="What travels with a $12 payment? A visual comparison of one Ed25519 signature and one ML-DSA-44 signature.">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap reader-wrap">
+  <header class="running">
+    <a class="byline" href="../../index.html"><span class="mark" aria-hidden="true"><i></i><i></i></span>Technology, Illustrated</a>
+    <nav aria-label="Main"><a href="../../index.html#issue-index">Issue index</a><a href="#sources">Sources</a></nav>
+  </header>
+  <main id="main">
+    <div class="reader-heading">
+      <p class="topic">Issue 01 <span>/</span> Quantum Readiness</p>
+      <h1>Today vs Post-Quantum</h1>
+      <p>What travels with a $12 payment?</p>
+    </div>
+    <figure class="spread">
+      <a class="flat" href="../../assets/issue-01.png" aria-label="Open the full-resolution spread">
+        <img src="../../assets/issue-01.png" width="2880" height="1920" alt="Two slips show the same $12 payment to Sam. Each blue square represents one byte of a digital signature. On the left, one Ed25519 signature uses 64 bytes. It is one example in use today. On the right, one ML-DSA-44 signature uses 2,420 bytes. This post-quantum scheme is designed to make signatures hard to forge even with a powerful quantum computer.">
+      </a>
+      <figcaption><span>Illustrated spread <span class="slash">/</span> December 2026</span><a href="../../assets/issue-01.png">Open full size</a></figcaption>
+    </figure>
+    <section class="reading" aria-labelledby="text-title">
+      <div><h2 id="text-title">Inside the spread</h2><p class="topic reader-label">The digital signature</p></div>
+      <div class="reading-text">
+        <p>Sam bought both movie tickets. You’re sending back your $12 share. Your wallet signs the payment with your secret key. The signature travels with the payment, and the network checks it with your public key.</p>
+        <table><caption>Size of one signature</caption><thead><tr><th scope="col">Signature scheme</th><th scope="col">Bytes</th></tr></thead><tbody>
+          <tr><th scope="row">Ed25519</th><td>64</td></tr><tr><th scope="row">ML-DSA-44</th><td>2,420</td></tr>
+        </tbody></table>
+        <p>Each blue square stands for one byte. The two grids compare one example of each kind of signature.</p>
+        <p>A powerful enough quantum computer could one day forge an Ed25519 signature. ML-DSA-44 is designed to resist that kind of forgery. To use it, the computers that check payments on the network need to support it too.</p>
+      </div>
+    </section>
+    <section class="sources" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Sources</h2>
+      <ul><li><a href="https://www.rfc-editor.org/rfc/rfc8032.html#section-5.1.6">RFC 8032 §5.1.6</a><span>Ed25519 signature encoding</span></li>
+      <li><a href="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf#page=26">NIST FIPS 204, Table 2</a><span>ML-DSA signature sizes</span></li></ul>
+    </section>
+    <section class="sources" aria-labelledby="about-title">
+      <h2 id="about-title">About the series</h2>
+      <div class="reading-text">
+        <p>Each issue starts with a question about everyday technology and answers it in one illustrated magazine spread.</p>
+        <p>Concept, direction and final decisions by Takaaki Suzuki. Created with AI-assisted design and code. Unaffiliated with my employer.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="foot-line"><a href="../../index.html">Technology, Illustrated</a><a href="../../index.html#issue-index">All issues</a></footer>
+</div>
+</body>
+</html>
