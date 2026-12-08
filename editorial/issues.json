@@ -7,6 +7,8 @@
     "display_date": "December 2026",
     "intro": "Sam bought both movie tickets. You send him your $12 share. What travels with the payment?",
     "cover": "assets/issue-01-small.webp",
-    "thumbnail": "assets/issue-01-detail.webp"
+    "thumbnail": "assets/issue-01-detail.webp",
+    "share_image": "assets/issue-01-magazine.jpg",
+    "share_alt": "An open issue of Technology, Illustrated on a cobalt-blue background. Two blue grids compare the digital signatures that accompany a $12 payment."
   }
 ]

@@ -63,16 +63,20 @@ h1, h2, p, figure, ol, ul { margin: 0; }
 .colophon p { max-width: 52ch; line-height: 1.48; font-size: 1.07rem; }
 .colophon .credit { font-size: .88rem; margin-top: 12px; color: var(--muted); max-width: 68ch; }
 .reader-wrap { max-width: 1240px; }
-.reader-heading { padding: clamp(32px, 4vw, 58px) 0 25px; }
-.reader-heading h1 { margin-block: 7px 10px; font: 400 clamp(2.9rem, 6.7vw, 6.2rem)/1 var(--serif); letter-spacing: -.055em; }
-.reader-heading > p:last-child { font-size: 1.15rem; color: var(--muted); }
+.reader-heading { padding: 18px 0 14px; }
+.reader-heading h1 { margin-top: 5px; font: 400 1.65rem/1.09 var(--serif); letter-spacing: -.035em; }
 .reader-heading .topic span, .slash { padding-inline: 7px; color: var(--muted); }
 .flat { display: block; background: #eee7d9; cursor: zoom-in; }
 .flat img { display: block; width: 100%; height: auto; }
 .spread figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 13px 0 0; }
 .spread figcaption a { color: var(--blue); }
 @media (min-width: 671px) {
-  .spread { max-width: calc((100svh - 3rem) * 1.5); margin-inline: auto; }
+  .reader-heading, .spread { max-width: calc((100svh - 3rem) * 1.5); margin-inline: auto; }
+  /* The printed title is legible here. Keep the HTML heading in the accessibility tree. */
+  .reader-heading h1 {
+    position: absolute; width: 1px; height: 1px; margin: 0;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
 }
 .reading, .sources { display: grid; grid-template-columns: 1fr 1.65fr; gap: 30px; padding: 24px 0; border-top: 1px solid var(--ink); }
 .reading { margin-top: 40px; }
@@ -121,9 +125,6 @@ td { color: var(--blue); font-weight: 550; }
   .entry-topic { grid-column: 3; }
   .catalogue-row time { display: none; }
   .colophon { margin-top: 30px; padding: 20px 0 27px; grid-template-columns: 1fr; gap: 12px; }
-  .reader-heading { padding: 27px 0 20px; }
-  .reader-heading h1 { font-size: clamp(2.55rem, 9vw, 3.3rem); }
-  .reader-heading > p:last-child { font-size: 1rem; }
   .spread figcaption { font-size: .79rem; }
   .reading, .sources { grid-template-columns: 1fr; gap: 16px; padding: 18px 0; }
   .reading { margin-top: 25px; }

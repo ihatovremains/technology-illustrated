@@ -21,11 +21,14 @@ rows = []
 records = []
 for issue in issues:
     href = f"issues/{issue['number']}/index.html"
-    for filename in (href, issue["cover"], issue["thumbnail"]):
+    share_image = issue.get("share_image", issue["cover"])
+    for filename in (href, issue["cover"], issue["thumbnail"], share_image):
         if not (docs / filename).is_file():
             raise FileNotFoundError(filename)
     record = {key: escape(value, quote=True) for key, value in issue.items()}
     record["href"] = escape(href, quote=True)
+    record["share_image"] = escape(share_image, quote=True)
+    record["share_alt"] = record.get("share_alt", record["title"])
     records.append(record)
     rows.append(row_template.substitute(record))
 
