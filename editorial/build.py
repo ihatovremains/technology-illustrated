@@ -33,8 +33,8 @@ for issue in issues:
     rows.append(row_template.substitute(record))
 
 latest = records[0]
-# The series link preview features the orange-peel issue independently of the homepage lead.
-shared = next(record for record in records if record["number"] == "02")
+# The series link preview uses the issue featured on the LinkedIn profile.
+shared = next(record for record in records if record["number"] == "03")
 template = Template((editorial / "home.html").read_text(encoding="utf-8"))
 count = f"{len(records)} issue" + ("s" if len(records) != 1 else "")
 (docs / "index.html").write_text(

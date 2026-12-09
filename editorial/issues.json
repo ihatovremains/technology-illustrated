@@ -31,6 +31,8 @@
     "display_date": "December 2026",
     "intro": "One open hour, tucked between two busy blocks. Follow the request from an AI app to a calendar and back.",
     "cover": "assets/issue-03-small.webp",
-    "thumbnail": "assets/issue-03-detail.webp"
+    "thumbnail": "assets/issue-03-detail.webp",
+    "share_image": "assets/issue-03-magazine-limestone.jpg",
+    "share_alt": "An open magazine on a warm limestone-colored background. Light shines through a gap between green books marked “2–3 pm is open.”"
   }
 ]
