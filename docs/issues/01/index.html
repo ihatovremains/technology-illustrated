@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>What travels with a $12 payment? · Issue 01 · Technology, Illustrated</title>
-  <meta name="description" content="What travels with a $12 payment? A visual comparison of one Ed25519 signature and one ML-DSA-44 signature.">
+  <title>The size of a signature. · Issue 01 · Technology, Illustrated</title>
+  <meta name="description" content="One $12 payment, two signature schemes. Compare a 64-byte Ed25519 signature with a 2,420-byte ML-DSA-44 signature.">
   <link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
@@ -17,22 +17,25 @@
   <main id="main">
     <div class="reader-heading">
       <p class="topic">Issue 01 <span>/</span> Quantum Readiness</p>
-      <h1>What travels with a $12 payment?</h1>
+      <h1>The size of a signature.</h1>
     </div>
     <figure class="spread">
-      <a class="flat" href="../../assets/issue-01.png" aria-label="Open the full-resolution spread">
-        <img src="../../assets/issue-01-small.webp" width="2880" height="1920" srcset="../../assets/issue-01-small.webp 1200w, ../../assets/issue-01-large.webp 2400w" sizes="(max-width: 670px) 100vw, (max-width: 1240px) 94vw, 1200px" alt="On a sunlit yellow background, two white slips show the same $12 payment to Sam. Each blue square is one byte of a digital signature. On the left, one Ed25519 signature uses 64 bytes. It is one example in use today. On the right, one ML-DSA-44 signature uses 2,420 bytes. This post-quantum scheme is designed to make signatures hard to forge even with a powerful quantum computer.">
+      <a class="flat" href="../../assets/issue-01.png" aria-label="Open the full-resolution spread" aria-describedby="spread-image">
+        <img id="spread-image" src="../../assets/issue-01-small.webp" width="2880" height="1920" srcset="../../assets/issue-01-small.webp 1200w, ../../assets/issue-01-large.webp 2400w" sizes="(max-width: 670px) 100vw, (max-width: 1240px) 94vw, 1200px" alt="Beside an orange text panel, a small gold-edged blue grid overlaps the upper-left corner of a larger blue grid above a planetary horizon. Each square is one byte. For the same $12 payment, the small grid represents one Ed25519 signature (64 bytes) and the large grid one ML-DSA-44 signature (2,420 bytes).">
       </a>
-      <figcaption><span>Illustrated spread <span class="slash">/</span> December 2026</span><a href="../../assets/issue-01.png">Open full size</a></figcaption>
+      <figcaption class="spread-caption">
+        <p class="caption-copy">For the same $12 payment, one ML-DSA-44 signature takes 2,356 more bytes to send or store than one Ed25519 signature.</p>
+        <span>Illustrated spread <span class="slash">/</span> December 2026</span><a href="../../assets/issue-01.png">Open full size</a>
+      </figcaption>
     </figure>
     <section class="reading" aria-labelledby="text-title">
       <div><h2 id="text-title">Inside the spread</h2><p class="topic reader-label">The digital signature</p></div>
       <div class="reading-text">
-        <p>Sam bought both movie tickets. You’re sending back your $12 share. Your wallet signs the payment with your secret key. The signature travels with the payment, and the network checks it with your public key.</p>
+        <p>Your wallet signs the payment with its private key. The network uses the matching public key to check that signature. Each of the two schemes shown here produces a fixed-length signature for any payment amount.</p>
         <table><caption>Size of one signature</caption><thead><tr><th scope="col">Signature scheme</th><th scope="col">Bytes</th></tr></thead><tbody>
           <tr><th scope="row">Ed25519</th><td>64</td></tr><tr><th scope="row">ML-DSA-44</th><td>2,420</td></tr>
         </tbody></table>
-        <p>Each blue square is one byte of a digital signature. The two grids compare one example of each kind of signature.</p>
+        <p>Each blue square is one byte of a digital signature. Each grid shows one complete signature. The gold-edged grid overlaps the larger one so you can compare their sizes at the same scale.</p>
         <p>A powerful enough quantum computer could one day forge an Ed25519 signature. ML-DSA-44 is designed to resist that kind of forgery. To use it, the computers that check payments on the network need to support it too.</p>
       </div>
     </section>

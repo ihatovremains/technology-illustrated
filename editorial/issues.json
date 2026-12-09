@@ -1,15 +1,15 @@
 [
   {
     "number": "01",
-    "title": "What travels with a $12 payment?",
+    "title": "The size of a signature.",
     "topic": "Quantum Readiness",
     "date": "2026-12",
     "display_date": "December 2026",
-    "intro": "Sam bought both movie tickets. Two blue grids show how much signature data can travel with your $12 share.",
+    "intro": "One $12 payment. Two ways to sign it. Blue grids show how much data each digital signature takes to send or store.",
     "cover": "assets/issue-01-small.webp",
     "thumbnail": "assets/issue-01-detail.webp",
     "share_image": "assets/issue-01-magazine.jpg",
-    "share_alt": "An open issue of Technology, Illustrated on a cobalt-blue background. Two blue grids compare the digital signatures that accompany a $12 payment."
+    "share_alt": "An open orange-and-black magazine spread on a cobalt-blue background. Two overlapping blue grids compare the size of one Ed25519 signature and one ML-DSA-44 signature."
   },
   {
     "number": "02",

@@ -70,6 +70,8 @@ h1, h2, p, figure, ol, ul { margin: 0; }
 .flat img { display: block; width: 100%; height: auto; }
 .spread figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 13px 0 0; }
 .spread figcaption a { color: var(--blue); }
+.spread .spread-caption { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; }
+.spread-caption .caption-copy { grid-column: 1 / -1; max-width: 72ch; color: var(--ink); font-size: 1rem; line-height: 1.45; }
 @media (min-width: 671px) {
   .reader-heading, .spread { max-width: calc((100svh - 3rem) * 1.5); margin-inline: auto; }
   /* The printed title is legible here. Keep the HTML heading in the accessibility tree. */
