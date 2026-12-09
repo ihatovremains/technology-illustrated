@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Today vs Post-Quantum · Issue 01 · Technology, Illustrated</title>
+  <title>What travels with a $12 payment? · Issue 01 · Technology, Illustrated</title>
   <meta name="description" content="What travels with a $12 payment? A visual comparison of one Ed25519 signature and one ML-DSA-44 signature.">
   <link rel="stylesheet" href="../../assets/site.css">
 </head>
@@ -17,11 +17,11 @@
   <main id="main">
     <div class="reader-heading">
       <p class="topic">Issue 01 <span>/</span> Quantum Readiness</p>
-      <h1>Today vs Post-Quantum</h1>
+      <h1>What travels with a $12 payment?</h1>
     </div>
     <figure class="spread">
       <a class="flat" href="../../assets/issue-01.png" aria-label="Open the full-resolution spread">
-        <img src="../../assets/issue-01.png" width="2880" height="1920" alt="Two slips show the same $12 payment to Sam. Each blue square represents one byte of a digital signature. On the left, one Ed25519 signature uses 64 bytes. It is one example in use today. On the right, one ML-DSA-44 signature uses 2,420 bytes. This post-quantum scheme is designed to make signatures hard to forge even with a powerful quantum computer.">
+        <img src="../../assets/issue-01-small.webp" width="2880" height="1920" srcset="../../assets/issue-01-small.webp 1200w, ../../assets/issue-01-large.webp 2400w" sizes="(max-width: 670px) 100vw, (max-width: 1240px) 94vw, 1200px" alt="On a sunlit yellow background, two white slips show the same $12 payment to Sam. Each blue square is one byte of a digital signature. On the left, one Ed25519 signature uses 64 bytes. It is one example in use today. On the right, one ML-DSA-44 signature uses 2,420 bytes. This post-quantum scheme is designed to make signatures hard to forge even with a powerful quantum computer.">
       </a>
       <figcaption><span>Illustrated spread <span class="slash">/</span> December 2026</span><a href="../../assets/issue-01.png">Open full size</a></figcaption>
     </figure>
@@ -32,7 +32,7 @@
         <table><caption>Size of one signature</caption><thead><tr><th scope="col">Signature scheme</th><th scope="col">Bytes</th></tr></thead><tbody>
           <tr><th scope="row">Ed25519</th><td>64</td></tr><tr><th scope="row">ML-DSA-44</th><td>2,420</td></tr>
         </tbody></table>
-        <p>Each blue square stands for one byte. The two grids compare one example of each kind of signature.</p>
+        <p>Each blue square is one byte of a digital signature. The two grids compare one example of each kind of signature.</p>
         <p>A powerful enough quantum computer could one day forge an Ed25519 signature. ML-DSA-44 is designed to resist that kind of forgery. To use it, the computers that check payments on the network need to support it too.</p>
       </div>
     </section>

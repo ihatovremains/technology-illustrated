@@ -1,11 +1,11 @@
 [
   {
     "number": "01",
-    "title": "Today vs Post-Quantum",
+    "title": "What travels with a $12 payment?",
     "topic": "Quantum Readiness",
     "date": "2026-12",
     "display_date": "December 2026",
-    "intro": "Sam bought both movie tickets. You send him your $12 share. What travels with the payment?",
+    "intro": "Sam bought both movie tickets. Two blue grids show how much signature data can travel with your $12 share.",
     "cover": "assets/issue-01-small.webp",
     "thumbnail": "assets/issue-01-detail.webp",
     "share_image": "assets/issue-01-magazine.jpg",
@@ -22,5 +22,15 @@
     "thumbnail": "assets/issue-02-detail.webp",
     "share_image": "assets/issue-02-magazine.jpg",
     "share_alt": "An open magazine on a blue, mint and lavender gradient. An orange peel curls into yellow and magenta printing dots across the spread."
+  },
+  {
+    "number": "03",
+    "title": "Am I free on Friday?",
+    "topic": "Model Context Protocol (MCP)",
+    "date": "2026-12",
+    "display_date": "December 2026",
+    "intro": "One open hour, tucked between two busy blocks. Follow the request from an AI app to a calendar and back.",
+    "cover": "assets/issue-03-small.webp",
+    "thumbnail": "assets/issue-03-detail.webp"
   }
 ]

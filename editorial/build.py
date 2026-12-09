@@ -33,8 +33,14 @@ for issue in issues:
     rows.append(row_template.substitute(record))
 
 latest = records[0]
+# The series link preview features the orange-peel issue independently of the homepage lead.
+shared = next(record for record in records if record["number"] == "02")
 template = Template((editorial / "home.html").read_text(encoding="utf-8"))
 count = f"{len(records)} issue" + ("s" if len(records) != 1 else "")
 (docs / "index.html").write_text(
-    template.substitute(latest, rows="".join(rows), count=count), encoding="utf-8"
+    template.substitute(
+        latest, rows="".join(rows), count=count, shared_number=shared["number"],
+        shared_topic=shared["topic"], shared_intro=shared["intro"],
+        share_image=shared["share_image"], share_alt=shared["share_alt"],
+    ), encoding="utf-8"
 )
